@@ -63,7 +63,7 @@ I'm **Averil Dwi Yokta Mauladani**, a Fullstack Developer student from SMK Telko
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Everilll&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=Everilll&theme=default&hide_border=true" />
 </p>
 
 ---
