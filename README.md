@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Averil 👋</h1>
+<h1 align="center">Hi, I'm Averil Dwi Yokta Mauladani</h1>
 
 <p align="center">
   <b>Backend-focused Fullstack Developer</b> · Building reliable systems and scalable APIs
@@ -16,13 +16,13 @@
 
 I'm **Averil Dwi Yokta Mauladani**, a Fullstack Developer student from SMK Telkom Malang with a strong focus on backend development. I enjoy building reliable systems and APIs, while still being capable of handling the frontend side when needed.
  
-- 🏫 Currently studying at **SMK Telkom Malang**
-- 🔭 Currently working on fullstack projects with **Next.js** & **NestJS**
-- 🛠️ Actively building personal projects to sharpen my skills
-- 🌱 Always learning and exploring modern web technologies
-- 💡 Passionate about creating products that solve real problems
-- 🤝 Open to collaboration on interesting and impactful projects
-- 📍 Based in Malang, Indonesia
+- Currently studying at **SMK Telkom Malang**
+- Currently working on fullstack projects with **Next.js** & **NestJS**
+- Actively building personal projects to sharpen my skills
+- Always learning and exploring modern web technologies
+- Passionate about creating products that solve real problems
+- Open to collaboration on interesting and impactful projects
+- Based in Malang, Indonesia
 
 ---
 
