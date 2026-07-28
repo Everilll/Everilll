@@ -1,8 +1,5 @@
-<h1 align="center">Hi, I'm Averil Dwi Yokta Mauladani</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=150&text=Hi,%20I'm%20Averil&fontSize=50&fontColor=ffffff&fontAlignY=45&animation=twinkling&desc=Backend-focused%20Fullstack%20Developer&descSize=20&descAlignY=85&section=header" />
 
-<p align="center">
-  <b>Backend-focused Fullstack Developer</b> · Building reliable systems and scalable APIs
-</p>
 
 <p align="center">
   <a href="mailto:averildwiy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -10,21 +7,27 @@
   <a href="https://github.com/Everilll"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-I'm a Software Engineering (RPL) student at SMK Telkom Malang with a strong focus on backend development, building reliable systems and well-structured APIs. I'm also capable of working across the frontend when a project calls for it.
+<div align="center">
 
-Using Next.js and NestJS, I build fullstack projects end-to-end from database design to API development to the user interface. I'm continuously sharpening my skills through personal projects, with plans to pursue further studies at Universitas Brawijaya.
+  I'm a Software Engineering (RPL) student at SMK Telkom Malang with a strong focus on backend development, building reliable systems and well-structured APIs. I'm also capable of working across the frontend when a project calls for it.
+
+  Using Next.js and NestJS, I build fullstack projects end-to-end from database design to API development to the user interface. I'm continuously sharpening my skills through personal projects
+
+</div>
+
+<div align="center">
 
 ### Core Tech Stacks
 ![My Skills](https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,tailwind,prisma,postgres)
 
 ### Other Tech Stacks
-![My Skills](https://skillicons.dev/icons?perline=9&i=html,css,js,nodejs,express,java,python,mysql,expo)
+![My Skills](https://skillicons.dev/icons?perline=9&i=html,css,js,nodejs,express,java,python,mysql)
 
 ### Tools
 ![My Skills](https://skillicons.dev/icons?i=vscode,figma,postman,github,git,notion)
 
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3a8a,100:0ea5e9&height=2&section=header" width="100%">
 <div align="center">
 <h3>Statistics</h3>
 
@@ -36,4 +39,8 @@ Using Next.js and NestJS, I build fullstack projects end-to-end from database de
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Everilll&bg_color=0D1117&color=0EA5E9&line=0EA5E9&point=FFFFFF&area_color=1E3A8A&area=true&title_color=38BDF8&hide_border=true)
 
+
+
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=100&section=footer" />
