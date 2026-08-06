@@ -8,7 +8,7 @@
 
 <div align="center">
 
-  I'm <b>Averil Dwi Yokta Mauladani</b>, a Software Engineering (RPL) student at SMK Telkom Malang with a strong focus on backend development, building reliable systems and well-structured APIs. I'm also capable of working across the frontend when a project calls for it.
+  I'm <b>Averil Dwi Yokta Mauladani</b>, a Software Engineering (RPL) student at SMK Telkom Malang, <br/> with a strong focus on backend development, building reliable systems and well-structured APIs. I'm also capable of working across the frontend when a project calls for it.
 
   Using Next.js and NestJS, I build fullstack projects end-to-end from database design to API development to the user interface. I'm continuously sharpening my skills through personal projects.
 
