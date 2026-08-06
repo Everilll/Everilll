@@ -1,10 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=150&text=Hi,%20I'm%20Averil&fontSize=50&fontColor=ffffff&fontAlignY=45&animation=twinkling&desc=Backend-focused%20Full%20Stack%20Developer&descSize=20&descAlignY=85&section=header" />
 
-
 <p align="center">
   <a href="mailto:averildwiy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/averildwi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Everilll"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/averildwi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <div align="center">
@@ -18,29 +17,28 @@
 <div align="center">
 
 ### Core Tech Stacks
-![My Skills](https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,tailwind,prisma,postgres)
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=ts,nestjs,nextjs,react,tailwind,expo,shadcnui" height="48" alt="Icons" />
+</p>
 
 ### Other Tech Stacks
-![My Skills](https://skillicons.dev/icons?perline=9&i=html,css,js,nodejs,express,java,python,mysql)
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=html,css3,js,nodejs,express,java,python,numpy,pandas" height="48" alt="Icons" />
+</p>
+
+### Databases & ORM
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=postgresql,mysql,supabase,prisma" height="48" alt="Deployment Icons" />
+</p>
 
 ### Tools
-![My Skills](https://skillicons.dev/icons?i=vscode,figma,postman,github,git,notion)
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=github,git,vscode,antigravity,cursor,opencode,n8n,figma,postman,swagger,notion" height="48" alt="Deployment Icons" />
+</p>
 
-</div>
-
-<div align="center">
-<h3>Statistics</h3>
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Everilll&theme=default&show_icons=true&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Everilll&card_width=495&langs_count=7&layout=compact&theme=default&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Everilll&hide_border=true&background=0D1117&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9&sideLabels=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=1E3A8A)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Everilll&bg_color=0D1117&color=0EA5E9&line=0EA5E9&point=FFFFFF&area_color=1E3A8A&area=true&title_color=38BDF8&hide_border=true)
-
-
-
-</div>
+### Deployments & Cloud
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=ubuntu,digitalocean,railway,netlify,vercel,gcp" height="48" alt="Deployment Icons" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=100&section=footer" />
