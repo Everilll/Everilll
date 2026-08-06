@@ -38,7 +38,7 @@
 
 ### Deployments & Cloud
 <p>
-  <img src="https://skills.syvixor.com/api/icons?i=ubuntu,digitalocean,railway,netlify,vercel,gcp" height="48" alt="Cloud & Deployments: Ubuntu, DigitalOcean, Railway, Netlify, Vercel, GCP" />
+  <img src="https://skills.syvixor.com/api/icons?i=railway,vercel,netlify,resend,cloudinary,ubuntu,digitalocean,gcp" height="48" alt="Cloud & Deployments: Ubuntu, DigitalOcean, Railway, Netlify, Vercel, GCP, Cloudinary, Resend" />
 </p>
 
 </div>
