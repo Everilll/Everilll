@@ -18,7 +18,7 @@
 
 ### Core Tech Stacks
 <p>
-  <img src="https://skills.syvixor.com/api/icons?i=ts,nestjs,nextjs,react,tailwind,expo,shadcnui" height="48" alt="Core Tech Stack: TypeScript, NestJS, Next.js, React, Tailwind CSS, Expo, Shadcn UI" />
+  <img src="https://skills.syvixor.com/api/icons?i=ts,nestjs,nextjs,expo,react,tailwind,shadcnui" height="48" alt="Core Tech Stack: TypeScript, NestJS, Next.js, React, Tailwind CSS, Expo, Shadcn UI" />
 </p>
 
 ### Other Tech Stacks
