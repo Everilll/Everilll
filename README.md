@@ -31,9 +31,10 @@
   <img src="https://skills.syvixor.com/api/icons?i=postgresql,mysql,supabase,prisma" height="48" alt="Databases and ORM: PostgreSQL, MySQL, Supabase, Prisma ORM" />
 </p>
 
-### Tools
+### Tools & Workspace
 <p>
-  <img src="https://skills.syvixor.com/api/icons?i=github,git,vscode,antigravity,cursor,opencode,n8n,figma,postman,swagger,notion" height="48" alt="Developer Tools: Git, VS Code, Cursor, n8n, Postman, Swagger, Figma, Notion" />
+  <img src="https://skills.syvixor.com/api/icons?i=vscode,antigravity,cursor,opencode,github,git" height="48" alt="Tools & Workspace: VSCode, AntiGravity, Cursor, OpenCode, GitHub, Git" /><br/>
+  <img src="https://skills.syvixor.com/api/icons?i=postman,swagger,n8n,figma,notion" height="48" alt="Tools & Workspace: Postman, Swagger, n8n, FIgma, Notion" />
 </p>
 
 ### Deployments & Cloud
